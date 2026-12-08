@@ -38,3 +38,7 @@ Tools and workflows developed by our group for reproducible genomic analysis.
 ### Genomic utilities
 
 - **[EdsTools](https://github.com/Genome-Function-Initiative-Oxford/EdsTools)** — BEDTools-style utilities for working with VCF and BED files, including retrieving the allele sequence most represented in a peak.
+
+### Other computational tools
+
+- **[iron-absorption-prediction](https://github.com/Genome-Function-Initiative-Oxford/iron-absorption-prediction)** — Research code and resources for predicting iron absorption.
